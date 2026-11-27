@@ -853,7 +853,7 @@ if (authAction && loggedInUser) {
   logoutButton.textContent = "Abmelden";
   logoutButton.addEventListener("click", () => {
     localStorage.removeItem(authStorageKey);
-    window.location.href = "login.html?v=zahlung-versand-20261127";
+    window.location.href = new URL("login.html?v=zahlung-versand-20261127", document.baseURI).href;
   });
   authAction.replaceWith(logoutButton);
 }
