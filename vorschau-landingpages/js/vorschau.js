@@ -853,7 +853,7 @@ if (authAction && loggedInUser) {
   logoutButton.textContent = "Abmelden";
   logoutButton.addEventListener("click", () => {
     localStorage.removeItem(authStorageKey);
-    window.location.href = "login.html?v=produktbilder-lokal-20261127";
+    window.location.href = "login.html?v=rechtliches-20261127";
   });
   authAction.replaceWith(logoutButton);
 }
@@ -868,7 +868,7 @@ if (loginForm) {
 
     if (email === demoEmail && password === demoPassword) {
       localStorage.setItem(authStorageKey, email);
-      window.location.href = "index.html?v=produktbilder-lokal-20261127";
+      window.location.href = "index.html?v=rechtliches-20261127";
       return;
     }
 

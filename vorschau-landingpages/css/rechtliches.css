@@ -1,0 +1,12 @@
+.legal-content { max-width: 960px; }
+.legal-copy { line-height: 1.75; }
+.legal-copy h2 { margin: 28px 0 10px; font-size: clamp(20px, 3vw, 25px); line-height: 1.35; }
+.legal-copy p + p { margin-top: 14px; }
+.legal-copy a { text-decoration: underline; text-underline-offset: 3px; }
+.legal-notice { padding: 20px; border-left: 4px solid var(--green); border-radius: 8px; background: #f0f2ee; }
+.legal-notice h2 { margin-top: 0; }
+.legal-form { margin-top: 28px; padding: 20px; border: 1px solid #ccd1c7; border-radius: 8px; overflow-wrap: anywhere; }
+.legal-form h2 { margin-top: 0; }
+.legal-form p { overflow-wrap: anywhere; }
+.legal-date { margin-top: 28px; font-size: 14px; }
+@media (max-width: 480px) { .legal-copy { padding: 20px; } .legal-notice, .legal-form { padding: 14px; } }
