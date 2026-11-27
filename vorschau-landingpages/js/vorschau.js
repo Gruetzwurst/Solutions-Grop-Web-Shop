@@ -517,7 +517,7 @@ function calculateTotals(cart = readCart()) {
   const subtotal = cart.reduce((sum, token) => sum + getCartLine(token).price, 0);
   const discount = activeCoupon === "WELCOME10" ? Math.round(subtotal * 0.1 * 100) / 100 : 0;
   const taxableTotal = subtotal - discount;
-  const shipping = taxableTotal === 0 || taxableTotal >= 1000 ? 0 : 19.9;
+  const shipping = taxableTotal === 0 || taxableTotal >= 50 ? 0 : 4.95;
   const total = taxableTotal + shipping;
   const tax = total * 19 / 119;
   return { subtotal, discount, shipping, total, tax };
@@ -853,7 +853,7 @@ if (authAction && loggedInUser) {
   logoutButton.textContent = "Abmelden";
   logoutButton.addEventListener("click", () => {
     localStorage.removeItem(authStorageKey);
-    window.location.href = "login.html?v=faq-banner-20261127";
+    window.location.href = "login.html?v=zahlung-versand-20261127";
   });
   authAction.replaceWith(logoutButton);
 }
@@ -868,7 +868,7 @@ if (loginForm) {
 
     if (email === demoEmail && password === demoPassword) {
       localStorage.setItem(authStorageKey, email);
-      window.location.href = "index.html?v=faq-banner-20261127";
+      window.location.href = "index.html?v=zahlung-versand-20261127";
       return;
     }
 
