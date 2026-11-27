@@ -1,28 +1,28 @@
 const products = {
-  schreibtisch_milano: { name: "Schreibtisch Milano", price: 749, image: "https://testseite-ubungsfirma.web.app/calisma%20masasi/masa_1_minimal_beyaz_mese.webp" },
-  schreibtisch_natura: { name: "Schreibtisch Natura", price: 899, image: "https://testseite-ubungsfirma.web.app/calisma%20masasi/masa_2_koyu_ceviz.webp" },
-  schreibtisch_eckloesung: { name: "Eckschreibtisch Loft", price: 1190, image: "https://testseite-ubungsfirma.web.app/calisma%20masasi/masa_3_L_kose.webp" },
-  schreibtisch_pro: { name: "Premium-Höhenverstellbarer Schreibtisch Pro", price: 1590, image: "https://testseite-ubungsfirma.web.app/calisma%20masasi/masa_4_yukseklik_ayarli.webp" },
-  schreibtisch_nordic: { name: "Schreibtisch Nordic mit Regal", price: 990, image: "https://testseite-ubungsfirma.web.app/calisma%20masasi/masa_5_iskandinav_rafli.webp" },
-  stuhl_aero: { name: "Ergonomischer Bürostuhl Aero", price: 649, image: "https://testseite-ubungsfirma.web.app/ofis%20sandalyesi/sandalye_1_beyaz_gri_file.webp" },
-  stuhl_executive: { name: "Chefsessel Executive", price: 899, image: "https://testseite-ubungsfirma.web.app/ofis%20sandalyesi/sandalye_2_siyah_deri_yonetici.webp" },
-  stuhl_comfort: { name: "Bürostuhl Comfort", price: 799, image: "https://testseite-ubungsfirma.web.app/ofis%20sandalyesi/sandalye_3_gri_kumas_ergonomik.webp" },
-  stuhl_scandi: { name: "Designstuhl Scandi", price: 1190, image: "https://testseite-ubungsfirma.web.app/ofis%20sandalyesi/sandalye_4_krem_bukle_iskandinav.webp" },
-  stuhl_mesh: { name: "Ergonomischer Netzstuhl Mesh", price: 999, image: "https://testseite-ubungsfirma.web.app/ofis%20sandalyesi/sandalye_5_siyah_file_ergonomik.webp" },
-  schrank_natura: { name: "Schubladenschrank Natura", price: 549, image: "https://testseite-ubungsfirma.web.app/produkt3/dolap_1_beyaz_mese_3cekmeceli.webp" },
-  schrank_industrial: { name: "Aktenschrank Industrial", price: 749, image: "https://testseite-ubungsfirma.web.app/produkt3/dolap_2_siyah_metal_ahsap.webp" },
-  schrank_modern: { name: "Büroschrank Modern", price: 629, image: "https://testseite-ubungsfirma.web.app/produkt3/dolap_3_gri_ahsap_rafli.webp" },
-  lampe_natura: { name: "Tischleuchte Natura", price: 229, image: "https://testseite-ubungsfirma.web.app/produkt3/lamba_1_beyaz_ahsap.webp" },
-  lampe_metro: { name: "Metallleuchte Metro", price: 349, image: "https://testseite-ubungsfirma.web.app/produkt3/lamba_2_siyah_metal.webp" },
-  lampe_studio: { name: "Schreibtischleuchte Studio", price: 279, image: "https://testseite-ubungsfirma.web.app/produkt3/lamba_3_gri_ahsap_dimmer.webp" },
-  lampe_mobile: { name: "Akku-Tischleuchte Mobile", price: 399, image: "https://testseite-ubungsfirma.web.app/produkt3/lamba_4_beyaz_krom_sarjli.webp" },
-  lampe_scandi: { name: "Designleuchte Scandi", price: 299, image: "https://testseite-ubungsfirma.web.app/produkt3/lamba_5_iskandinav_ahsap.webp" },
-  kaffeemaschine_espresso: { name: "Espressomaschine Noir", price: 499, image: "https://testseite-ubungsfirma.web.app/produkt3/kahve_1_siyah_celik_espresso.webp" },
-  kaffeemaschine_filter: { name: "Filterkaffeemaschine Pure", price: 249, image: "https://testseite-ubungsfirma.web.app/produkt3/kahve_2_beyaz_gri_filtre.webp" },
-  kaffeemaschine_kapsel: { name: "Kapselmaschine Atelier", price: 329, image: "https://testseite-ubungsfirma.web.app/produkt3/kahve_3_siyah_ahsap_kapsul.webp" },
-  organizer_natura: { name: "Schreibtisch-Set Natura", price: 149, image: "https://testseite-ubungsfirma.web.app/produkt3/organizator_1_ahsap_beyaz_set.webp" },
-  organizer_executive: { name: "Organizer-Set Executive", price: 199, image: "https://testseite-ubungsfirma.web.app/produkt3/organizator_2_siyah_metal_deri.webp" },
-  organizer_minimal: { name: "Schreibtisch-Organizer Minimal", price: 179, image: "https://testseite-ubungsfirma.web.app/produkt3/organizator_3_gri_ahsap_minimal.webp" },
+  schreibtisch_milano: { name: "Schreibtisch Milano", price: 749, image: "images/produkte/schreibtische/schreibtisch-milano-eiche.webp" },
+  schreibtisch_natura: { name: "Schreibtisch Natura", price: 899, image: "images/produkte/schreibtische/schreibtisch-natura-walnuss.webp" },
+  schreibtisch_eckloesung: { name: "Eckschreibtisch Loft", price: 1190, image: "images/produkte/schreibtische/eckschreibtisch-loft.webp" },
+  schreibtisch_pro: { name: "Premium-Höhenverstellbarer Schreibtisch Pro", price: 1590, image: "images/produkte/schreibtische/schreibtisch-pro-hoehenverstellbar.webp" },
+  schreibtisch_nordic: { name: "Schreibtisch Nordic mit Regal", price: 990, image: "images/produkte/schreibtische/schreibtisch-nordic-mit-regal.webp" },
+  stuhl_aero: { name: "Ergonomischer Bürostuhl Aero", price: 649, image: "images/produkte/buerostuehle/buerostuhl-aero-weiss-grau-netz.webp" },
+  stuhl_executive: { name: "Chefsessel Executive", price: 899, image: "images/produkte/buerostuehle/chefsessel-executive-schwarz-leder.webp" },
+  stuhl_comfort: { name: "Bürostuhl Comfort", price: 799, image: "images/produkte/buerostuehle/buerostuhl-comfort-grau-stoff.webp" },
+  stuhl_scandi: { name: "Designstuhl Scandi", price: 1190, image: "images/produkte/buerostuehle/designstuhl-scandi-creme-boucle.webp" },
+  stuhl_mesh: { name: "Ergonomischer Netzstuhl Mesh", price: 999, image: "images/produkte/buerostuehle/netzstuhl-mesh-schwarz-ergonomisch.webp" },
+  schrank_natura: { name: "Schubladenschrank Natura", price: 549, image: "images/produkte/aufbewahrung/schubladenschrank-natura-eiche.webp" },
+  schrank_industrial: { name: "Aktenschrank Industrial", price: 749, image: "images/produkte/aufbewahrung/aktenschrank-industrial-metall-holz.webp" },
+  schrank_modern: { name: "Büroschrank Modern", price: 629, image: "images/produkte/aufbewahrung/bueroschrank-modern-holzregale.webp" },
+  lampe_natura: { name: "Tischleuchte Natura", price: 229, image: "images/produkte/beleuchtung/tischleuchte-natura-holz-weiss.webp" },
+  lampe_metro: { name: "Metallleuchte Metro", price: 349, image: "images/produkte/beleuchtung/metallleuchte-metro-schwarz.webp" },
+  lampe_studio: { name: "Schreibtischleuchte Studio", price: 279, image: "images/produkte/beleuchtung/schreibtischleuchte-studio-dimmbar.webp" },
+  lampe_mobile: { name: "Akku-Tischleuchte Mobile", price: 399, image: "images/produkte/beleuchtung/akku-tischleuchte-mobile-weiss.webp" },
+  lampe_scandi: { name: "Designleuchte Scandi", price: 299, image: "images/produkte/beleuchtung/designleuchte-scandi-holz.webp" },
+  kaffeemaschine_espresso: { name: "Espressomaschine Noir", price: 499, image: "images/produkte/kaffeemaschinen/espressomaschine-noir-edelstahl.webp" },
+  kaffeemaschine_filter: { name: "Filterkaffeemaschine Pure", price: 249, image: "images/produkte/kaffeemaschinen/filterkaffeemaschine-pure-weiss.webp" },
+  kaffeemaschine_kapsel: { name: "Kapselmaschine Atelier", price: 329, image: "images/produkte/kaffeemaschinen/kapselmaschine-atelier-holz.webp" },
+  organizer_natura: { name: "Schreibtisch-Set Natura", price: 149, image: "images/produkte/organisation/schreibtisch-set-natura-holz-weiss.webp" },
+  organizer_executive: { name: "Organizer-Set Executive", price: 199, image: "images/produkte/organisation/organizer-set-executive-metall-leder.webp" },
+  organizer_minimal: { name: "Schreibtisch-Organizer Minimal", price: 179, image: "images/produkte/organisation/schreibtisch-organizer-minimal-holz.webp" },
 };
 
 const productVariants = [
@@ -853,7 +853,7 @@ if (authAction && loggedInUser) {
   logoutButton.textContent = "Abmelden";
   logoutButton.addEventListener("click", () => {
     localStorage.removeItem(authStorageKey);
-    window.location.href = "login.html?v=banner-kompakt-20261120";
+    window.location.href = "login.html?v=produktbilder-lokal-20261127";
   });
   authAction.replaceWith(logoutButton);
 }
@@ -868,7 +868,7 @@ if (loginForm) {
 
     if (email === demoEmail && password === demoPassword) {
       localStorage.setItem(authStorageKey, email);
-      window.location.href = "index.html?v=banner-kompakt-20261120";
+      window.location.href = "index.html?v=produktbilder-lokal-20261127";
       return;
     }
 
