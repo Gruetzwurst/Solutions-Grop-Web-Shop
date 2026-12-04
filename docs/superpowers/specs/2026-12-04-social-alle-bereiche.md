@@ -1,0 +1,3 @@
+# Social-Demos für alle Bereiche – freigegeben
+Je Plattform neun Posts: je drei Büroeinrichtung, Events, bestehende Webshops. Neue Themen je Bereich: Angebot, Wissen/Tipps, Community-Frage. Instagram locker/bildbetont, LinkedIn geschäftlicher. Vorhandene lokale Bilder, CI-Grafiken und Demo-Kennzeichnung. Keine erfundenen Erfolge oder echten Abstimmungen.
+Filter Alle/Büroeinrichtung/Events/Webshops mit aria-pressed und Live-Zähler. Instagram-Dialognavigation folgt ausschließlich den gefilterten Posts; Schließen/Fokus und native LinkedIn-Details bewahren. Ohne JS bleiben alle neun vollständigen Posts sichtbar und inaktive Filter verborgen. Profilbeschreibungen auf alle Bereiche erweitern.
