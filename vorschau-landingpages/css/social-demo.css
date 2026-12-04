@@ -1,0 +1,8 @@
+/* Statische Demo, bewusst ohne Links oder interaktive Darstellung. */
+.site-footer .sg-social-demo { margin: 22px auto 0; padding-top: 20px; border-top: 1px solid #ffffff38; max-width: 720px; }
+.sg-social-demo h2 { margin: 0 0 6px; color: #f2f3f1; font-size: 18px; }
+.site-footer .sg-social-demo-label { margin: 0; color: #e0e5dc; font-size: 13px; }
+.sg-social-demo-platforms { display: flex; flex-wrap: wrap; justify-content: center; gap: 16px 30px; list-style: none; padding: 0; margin: 16px 0; }
+.sg-social-demo-platforms li { display: inline-flex; align-items: center; gap: 9px; color: #f2f3f1; font-size: 15px; font-weight: 600; }
+.sg-social-demo-platforms svg { flex: 0 0 22px; }
+.site-footer .sg-social-demo-note { margin: 0; color: #e0e5dc; font-size: 12px; line-height: 1.6; }
