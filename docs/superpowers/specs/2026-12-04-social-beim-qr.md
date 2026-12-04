@@ -1,0 +1,3 @@
+# Social-Demo neben QR-Code – freigegeben
+Social-Demo aus allen Footern entfernen; ausschließlich auf Startseite neben Feedback-QR bei „Lerne uns kennen“ als passendes zweites Feld. Breite Bildschirme: nebeneinander, schmale Bildschirme: untereinander. Instagram/LinkedIn bleiben lokale SVG-Symbole ohne Links; Demo-Hinweis bleibt. Feedbackziel, Navigation und Footer-Rechtslinks beibehalten.
+Ansatz: bestehende HTML-Inhalte verschieben und gemeinsame responsive Grid-Hülle statt neuer Widgets. Prüfung: 320/390/768/1280px, Layout-Rechtecke, QR-Bild/Link, kein Social im Footer, keine Navigation durch Social-Symbole.

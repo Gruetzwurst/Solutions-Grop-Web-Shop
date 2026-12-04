@@ -853,7 +853,7 @@ if (authAction && loggedInUser) {
   logoutButton.textContent = "Abmelden";
   logoutButton.addEventListener("click", () => {
     localStorage.removeItem(authStorageKey);
-    window.location.href = new URL("login.html?v=social-demo-20261204", document.baseURI).href;
+    window.location.href = new URL("login.html?v=social-beim-qr-20261204", document.baseURI).href;
   });
   authAction.replaceWith(logoutButton);
 }
@@ -868,7 +868,7 @@ if (loginForm) {
 
     if (email === demoEmail && password === demoPassword) {
       localStorage.setItem(authStorageKey, email);
-      window.location.href = "index.html?v=social-demo-20261204";
+      window.location.href = "index.html?v=social-beim-qr-20261204";
       return;
     }
 
