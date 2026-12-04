@@ -1,0 +1,4 @@
+# Social-Demo-Posts – freigegeben
+Zwei interne Seiten Instagram und LinkedIn mit je drei freigegebenen Texten zur Webshop-Abteilung: Angebot, Wissen, Community-Frage. Unterschiedliche Plattform-Ansprache, SG-CI, vorhandene Bilder und Logo. Kein echter Account, keine erfundenen Erfolge oder Interaktionszahlen, keine Kommentar-/Umfrageerfassung.
+Symbole bei „Lerne uns kennen“ werden echte interne Links; Demo-Kennzeichnung bleibt. Jede Seite enthält Plattformwechsel, Rückkehr zur Startsektion und Angebotspost-Link zu Webshop-Paketen. Vorhandene Navigation, Footer und Warenkorb wiederverwenden. Root-Weiterleitungen ergänzen.
+Ansätze: statische SG-Vorschauseiten (gewählt) statt externer Profile oder Social-Widgets. Visuelle Posts aus vorhandenem Commerce-Foto und HTML/CSS-Infografiken. Superdesign-Anmeldung scheitert an lokalem Konfigurationsverzeichnis; kein Canvas erstellt, Umsetzung direkt in freigegebener vorhandener Vorlage.

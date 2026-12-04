@@ -1,4 +1,4 @@
-/* Lokale Demo-Symbole beim Feedback, ohne Links oder Profile. */
+/* Lokale Demo-Symbole beim Feedback, mit internen Links zu Beispielposts. */
 .sg-connect-cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; width: 436px; max-width: 100%; margin: 24px 0 0 auto; align-items: stretch; }
 .sg-connect-cards .sg-feedback { width: 100%; margin: 0; }
 .sg-social-demo { box-sizing: border-box; padding: 16px; border: 1px solid #e2e5df; border-radius: 14px; background: #fff; color: var(--dark, #31342f); text-align: center; display: flex; flex-direction: column; align-items: center; }
@@ -9,3 +9,8 @@
 .sg-social-demo-platforms svg { flex: 0 0 22px; }
 .office .sg-social-demo .sg-social-demo-note { margin: auto 0 0; color: var(--muted, #666e5d); font-size: 12px; line-height: 1.6; }
 @media (max-width: 1100px) { .sg-connect-cards { grid-template-columns: minmax(0, 1fr); width: 210px; } }
+
+.sg-social-demo-platforms a { display: inline-flex; align-items: center; gap: 9px; color: var(--dark, #31342f); text-decoration: underline; text-underline-offset: 4px; padding: 5px 0; min-height: 36px; }
+.sg-social-demo-platforms a:hover { color: #4a5441; }
+.sg-social-demo-platforms a:focus-visible { outline: 3px solid var(--dark, #31342f); outline-offset: 4px; border-radius: 3px; }
+#lerne-uns-kennen { scroll-margin-top: 100px; }
