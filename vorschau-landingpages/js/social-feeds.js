@@ -1,0 +1,30 @@
+(() => {
+  const dialog = document.querySelector('#instagramPostDialog');
+  const grid = document.querySelector('.ig-post-grid');
+  const feed = document.querySelector('.ig-fallback-feed');
+  if (!dialog || !grid || !feed || typeof dialog.showModal !== 'function') return;
+  const posts = [...feed.querySelectorAll('.social-post')];
+  const tiles = [...grid.querySelectorAll('[data-post-index]')];
+  const content = dialog.querySelector('.ig-modal-content');
+  const previous = dialog.querySelector('[data-previous-post]');
+  const next = dialog.querySelector('[data-next-post]');
+  let current = -1, placeholder = null, origin = null;
+  const restore = () => { if (placeholder && current >= 0) { placeholder.replaceWith(posts[current]); placeholder = null; } };
+  const open = index => {
+    if (index < 0 || index >= posts.length) return;
+    restore(); current = index; origin = tiles[index];
+    placeholder = document.createComment('post-position');
+    posts[index].replaceWith(placeholder); content.append(posts[index]);
+    dialog.querySelector('[data-post-position]').textContent = `Beitrag ${index + 1} von ${posts.length} · Demo`;
+    previous.disabled = index === 0; next.disabled = index === posts.length - 1;
+    content.scrollTop = 0;
+    if (!dialog.open) dialog.showModal();
+  };
+  tiles.forEach(tile => tile.addEventListener('click', () => open(Number(tile.dataset.postIndex))));
+  previous.addEventListener('click', () => open(current - 1));
+  next.addEventListener('click', () => open(current + 1));
+  dialog.querySelector('[data-close-post]').addEventListener('click', () => dialog.close());
+  dialog.addEventListener('click', event => { if (event.target === dialog) { const r = dialog.getBoundingClientRect(); if (event.clientX < r.left || event.clientX > r.right || event.clientY < r.top || event.clientY > r.bottom) dialog.close(); } });
+  dialog.addEventListener('close', () => { restore(); current = -1; origin?.focus({preventScroll: true}); });
+  grid.hidden = false; feed.hidden = true;
+})();

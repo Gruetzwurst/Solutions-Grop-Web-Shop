@@ -48,3 +48,85 @@
 .social-page a:focus-visible { outline: 3px solid #31342f; outline-offset: 4px; }
 @media (max-width: 600px) { .social-profile { align-items: flex-start; gap: 14px; } .social-profile > img { width: 56px; height: 56px; flex-basis: 56px; } .social-profile .eyebrow { font-size: 10px; } .social-profile h2 { font-size: 24px; } .post-author { flex-wrap: wrap; padding: 16px; } .post-demo-badge { margin-left: 56px; } .post-body { padding: 20px; } }
 @media (max-width: 360px) { .post-art-options { grid-template-columns: 1fr; } }
+
+/* Plattformnahe Demo-Oberflächen; SG-Beitragsgrafiken bleiben bestehen. */
+.social-page { background: #fafafa; padding: 28px 20px 60px; }
+.platform-container { max-width: 1080px; margin: auto; }
+.feed-switch { display:flex; flex-wrap:wrap; gap:12px 24px; margin:0 0 22px; justify-content:flex-start; }
+.feed-switch a { font-size:14px; color:#31342f; text-underline-offset:5px; }
+.feed-switch a[aria-current] { font-weight:800; }
+.platform-topbar { display:flex; justify-content:space-between; align-items:center; gap:16px; padding:18px 24px; border-bottom:1px solid #dbdbdb; background:#fff; }
+.platform-topbar h1 { margin:0; font-size:27px; letter-spacing:-.7px; color:#202020; }
+.social-page-instagram .platform-topbar h1 { font-family:Georgia,serif; font-style:italic; }
+.platform-topbar > span { border:1px solid #d5dad3; border-radius:5px; padding:4px 8px; color:#525b50; font-size:11px; font-weight:700; }
+.feed-demo-notice { margin:20px 0; padding:12px 16px; background:#f0f3ee; border-radius:6px; color:#4b5546; font-size:12px; line-height:1.6; }
+.ig-shell { max-width:940px; margin:auto; background:#fff; border:1px solid #dbdbdb; border-radius:10px; padding:0 26px 26px; }
+.ig-shell .platform-topbar { margin:0 -26px; border-radius:10px 10px 0 0; }
+.ig-profile { display:grid; grid-template-columns:160px minmax(0,1fr); gap:35px; align-items:center; padding:38px 20px 24px; }
+.ig-avatar { width:128px; height:128px; border:1px solid #dedede; border-radius:50%; padding:16px; object-fit:contain; }
+.ig-handle { margin:0 0 16px; font-size:22px; display:flex; flex-wrap:wrap; align-items:center; gap:12px; }
+.ig-handle span { font-size:11px; background:#efefef; border-radius:5px; padding:5px 8px; color:#525252; }
+.ig-stats { font-size:14px; margin:0 0 17px; }.ig-stats span { color:#656565; }
+.ig-profile-copy h2 { font-size:15px; margin:0 0 7px; }.ig-profile-copy > p:not(.ig-handle):not(.ig-stats) { font-size:14px; line-height:1.6; margin-bottom:8px; }
+.ig-profile-copy a { color:#214d73; font-weight:700; font-size:13px; }
+.ig-highlights { display:flex; gap:30px; padding:8px 20px 22px; }
+.ig-highlights > span { display:flex; flex-direction:column; align-items:center; gap:8px; font-size:12px; font-weight:600; }
+.ig-highlights > span > span { display:grid; place-items:center; width:58px; height:58px; border:3px double #c5ccc1; border-radius:50%; font-size:24px; color:#525f4a; background:#f6f7f3; }
+.ig-grid-label { border-top:1px solid #dbdbdb; text-align:center; font-size:12px; font-weight:700; letter-spacing:1px; padding:18px 0; }
+.ig-grid-label span { font-weight:400; letter-spacing:0; color:#656565; }
+.ig-post-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:5px; }
+.ig-post-grid[hidden],.ig-fallback-feed[hidden] { display:none; }
+.ig-tile { position:relative; aspect-ratio:1; border:0; border-radius:0; padding:clamp(8px,2vw,24px); overflow:hidden; text-align:left; cursor:pointer; font:inherit; min-width:0; }
+.ig-tile:hover { filter:brightness(.93); }.ig-tile:focus-visible { outline:3px solid #111; outline-offset:3px; z-index:1; }
+.ig-tile-photo { background:#202a20; color:white; }
+.ig-tile-photo img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+.ig-tile-photo > span { position:absolute; inset:auto 0 0; padding:12%; font-size:clamp(12px,2.4vw,27px); font-weight:800; line-height:1.2; color:#fff; background:linear-gradient(transparent,#101d12e8); }
+.ig-tile-tips { background:#88979f; color:#142018; display:flex; flex-direction:column; justify-content:space-between; gap:8px; }
+.tile-kicker { font-size:clamp(6px,.8vw,10px); text-transform:uppercase; letter-spacing:.6px; }
+.ig-tile strong { font-size:clamp(12px,2.2vw,25px); line-height:1.2; }
+.tile-lines { font-size:clamp(7px,1vw,12px); line-height:1.8; }
+.ig-tile-question { background:#31342f; color:#fff; display:flex; flex-direction:column; justify-content:space-between; gap:8px; }
+.tile-answers { display:grid; grid-template-columns:repeat(4,1fr); gap:4px; }.tile-answers span { background:#e9ede4; color:#45523b; text-align:center; padding:5px 2px; border-radius:3px; font-size:clamp(8px,1.3vw,16px); }
+.ig-post-dialog { padding:0; border:0; border-radius:10px; width:min(1100px,calc(100% - 32px)); max-width:none; max-height:90dvh; color:#242424; background:#fff; box-shadow:0 18px 80px #0005; }
+.ig-post-dialog::backdrop { background:#000b; }
+.ig-dialog-toolbar { display:flex; justify-content:space-between; align-items:center; gap:10px; padding:12px 16px; border-bottom:1px solid #ddd; background:#fff; }
+.ig-dialog-toolbar > span { font-size:12px; }.ig-dialog-toolbar > div { display:flex; gap:8px; }
+.ig-dialog-toolbar button { font:inherit; font-size:13px; padding:8px 10px; background:#f2f2f2; border:1px solid #d6d6d6; border-radius:5px; cursor:pointer; min-height:36px; }
+.ig-dialog-toolbar button:disabled { color:#858585; cursor:default; }
+.ig-modal-content { overflow:auto; max-height:calc(90dvh - 65px); }
+.ig-modal-content .social-post { display:grid; grid-template-columns:1fr 1fr; grid-template-areas:'art author' 'art body' 'art reactions' 'art note'; border:0; box-shadow:none; border-radius:0; margin:0; }
+.ig-modal-content .post-author { grid-area:author; padding:16px; }.ig-modal-content .post-art { grid-area:art; align-self:stretch; }
+.ig-modal-content .post-body { grid-area:body; padding:20px; }.ig-modal-content .demo-reactions { grid-area:reactions; }.ig-modal-content .reaction-demo-note { grid-area:note; }
+.ig-modal-content .post-art-photo { min-height:400px; }.ig-modal-content .post-art-photo > img { height:100%; object-fit:cover; aspect-ratio:auto; }
+.ig-modal-content .post-body h2 { font-size:22px; }.ig-modal-content .post-body p,.ig-modal-content .post-body li { font-size:14px; line-height:1.65; }
+.demo-reactions { display:flex; align-items:center; gap:22px; padding:14px 20px; border-top:1px solid #ececec; color:#454d53; }
+.demo-reactions > span { display:inline-flex; align-items:center; gap:8px; font-size:13px; cursor:default; }
+.reaction-label { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0,0,0,0); }
+.social-post .reaction-demo-note { margin:0; padding:0 20px 14px; font-size:11px; color:#5f686e; }
+.social-page-linkedin { background:#f3f2ef; }.li-shell { max-width:1050px; margin:auto; }
+.li-shell > .platform-topbar { border:1px solid #deddda; border-radius:8px; margin-bottom:18px; }
+.li-shell .platform-topbar h1 { display:flex; align-items:center; gap:10px; font:700 23px Arial,sans-serif; color:#0a66c2; }
+.li-in-mark { display:grid; place-items:center; width:31px; height:31px; background:#0a66c2; color:#fff; border-radius:3px; font-size:25px; }
+.li-company { overflow:hidden; background:#fff; border:1px solid #deddda; border-radius:9px; }
+.li-cover { height:155px; background:#31342f; overflow:hidden; }.li-cover img { width:100%; height:100%; object-fit:cover; }
+.li-company-content { padding:0 25px 20px; }.li-company-logo { position:relative; margin-top:-38px; width:88px; height:88px; padding:9px; object-fit:contain; border:3px solid #fff; background:#fff; border-radius:7px; }
+.li-company-content h2 { margin:10px 0 7px; font-size:27px; }.li-company-content p { font-size:13px; line-height:1.7; color:#5d5d5d; margin:7px 0 12px; }.li-company-content .li-company-tagline { color:#242424; font-size:15px; margin-bottom:4px; }
+.li-website-link { display:inline-block; padding:8px 16px; color:#0a66c2; border:1px solid #0a66c2; border-radius:24px; font-weight:700; font-size:14px; text-decoration:none; }
+.li-company-tabs { display:flex; gap:28px; padding:0 25px; border-top:1px solid #e8e8e8; font-size:14px; }.li-company-tabs > * { padding:14px 0; }.li-company-tabs strong { border-bottom:3px solid #297147; color:#297147; }
+.li-content-layout { display:grid; grid-template-columns:250px minmax(0,1fr); gap:22px; align-items:start; }
+.li-about { background:#fff; padding:22px; border:1px solid #deddda; border-radius:9px; }.li-about h2 { font-size:18px; margin-bottom:12px; }.li-about p { font-size:13px; line-height:1.7; color:#525252; }.li-about hr { border:0; border-top:1px solid #e5e5e5; margin:20px 0; }.li-about > strong { font-size:14px; }.li-about .li-about-demo { font-size:11px; }
+.social-page-linkedin .li-feed { max-width:none; width:100%; gap:20px; }
+.li-feed-post { border:1px solid #deddda; box-shadow:none!important; border-radius:9px!important; }
+.li-feed-post .post-author { padding:16px 18px 8px; }.li-feed-post .post-author > img { width:44px; height:44px; }.li-feed-post .post-author div span { font-size:11px; }
+.li-feed-post .post-body { padding:10px 18px 18px; }.li-feed-post .post-body h2 { font-size:18px; line-height:1.35; margin:0 0 12px; }.li-feed-post .post-body p,.li-feed-post .post-body li { font-size:14px; line-height:1.65; }
+.li-feed-post .post-body .li-preview { margin-bottom:8px; }.li-post-body:has(.li-copy-details[open]) .li-preview { display:none; }
+.li-copy-details summary { display:inline-block; cursor:pointer; list-style:none; color:#525e68; font-size:13px; font-weight:700; margin-bottom:14px; text-decoration:underline; text-underline-offset:3px; }.li-copy-details summary::-webkit-details-marker { display:none; }
+.li-copy-details .read-less { display:none; }.li-copy-details[open] .read-more { display:none; }.li-copy-details[open] .read-less { display:inline; }
+.li-feed-post .button { background:#fff; color:#0a66c2; border:1px solid #0a66c2; border-radius:22px; min-height:36px; padding:8px 14px; font-size:13px; }
+.li-feed-post .demo-reactions { justify-content:space-around; gap:10px; padding:13px 10px; }.li-feed-post .demo-reactions > span { font-size:12px; gap:6px; }
+@media (max-width:900px) { .li-content-layout { grid-template-columns:minmax(0,1fr); }.li-about { display:none; } }
+@media (max-width:720px) { .ig-modal-content .social-post { display:block; }.ig-modal-content .post-art-photo { min-height:0; }.ig-modal-content .post-art-photo > img { aspect-ratio:1; height:auto; }.ig-post-dialog { width:calc(100% - 20px); }.ig-dialog-toolbar { padding:10px; }.ig-dialog-toolbar > span { max-width:80px; } }
+@media (max-width:600px) { .social-page { padding:18px 10px 36px; }.feed-switch { gap:12px 18px; }.ig-shell { padding:0 10px 10px; border-radius:6px; }.ig-shell .platform-topbar { margin:0 -10px; padding:14px; }.ig-profile { grid-template-columns:68px minmax(0,1fr); gap:14px; padding:25px 2px 18px; align-items:start; }.ig-avatar { width:68px; height:68px; padding:8px; }.ig-handle { font-size:16px; gap:8px; margin-bottom:12px; }.ig-stats { font-size:12px; margin-bottom:12px; }.ig-stats span { display:block; margin-top:5px; }.ig-profile-copy h2 { font-size:13px; }.ig-profile-copy > p:not(.ig-handle):not(.ig-stats) { font-size:12px; }.ig-profile-copy a { font-size:12px; }.ig-highlights { gap:24px; padding:5px 4px 18px; }.ig-highlights > span { font-size:11px; }.ig-highlights > span > span { width:48px; height:48px; }.ig-grid-label { font-size:10px; letter-spacing:.6px; padding:15px 0; }.ig-grid-label span { display:block; font-size:11px; margin-top:5px; }.ig-post-grid { gap:3px; }.ig-tile { padding:8px; gap:4px; }.tile-kicker { font-size:5px; letter-spacing:0; }.ig-tile strong { font-size:11px; }.tile-lines { font-size:6px; }.ig-tile-photo > span { font-size:12px; }.tile-answers { gap:2px; }.tile-answers span { padding:3px 1px; }.feed-demo-notice { padding:10px 12px; font-size:11px; }.li-cover { height:110px; }.li-company-content { padding:0 18px 18px; }.li-company-tabs { padding:0 18px; }.li-company-content h2 { font-size:24px; }.li-feed-post .post-author { flex-wrap:nowrap; gap:9px; }.li-feed-post .post-author > img { flex-basis:36px; width:36px; height:36px; }.li-feed-post .post-author strong { font-size:13px; }.li-feed-post .post-author .post-demo-badge { margin:0 0 0 auto; font-size:9px; padding:4px; }.li-feed-post .demo-reactions > span { flex-direction:column; font-size:10px; }.li-feed-post .post-body .post-hashtags { font-size:12px; } }
+/* Das komplette SG-Signet im Titelbild sichtbar halten. */
+.li-cover img { object-fit: contain; object-position: right center; }
+.ig-highlights svg { width: 24px; height: 24px; }
