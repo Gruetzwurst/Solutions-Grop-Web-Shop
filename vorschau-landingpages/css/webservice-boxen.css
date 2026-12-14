@@ -1,0 +1,20 @@
+.webservice-choice { display:flex; flex-wrap:wrap; gap:12px; margin:0 0 12px; }
+.webservice-choice[hidden],.webservice-panel[hidden] { display:none!important; }
+.webservice-choice button { font:inherit; font-weight:700; padding:12px 24px; min-height:44px; border:1px solid #b9c3b4; border-radius:24px; color:#31342f; background:#fff; cursor:pointer; }
+.webservice-choice button[aria-pressed="true"] { background:#31342f; color:#fff; border-color:#31342f; }
+.webservice-choice button:focus-visible { outline:3px solid #31342f; outline-offset:3px; }
+.ws-mode-status { color:#555e53; font-size:14px; margin:0 0 25px; }
+.ws-panel-title { font-size:22px; margin:0 0 22px; }
+.webservice-panel + .webservice-panel { margin-top:35px; }
+.webservice-choice:not([hidden]) ~ .webservice-panel { margin-top:0; }
+.ws-card { display:flex; flex-direction:column; min-width:0; }
+.ws-card h3 { font-size:28px; }.ws-card h4 { font-size:16px; margin:24px 0 8px; }
+.ws-card .ws-setup { margin-top:24px; }.ws-card .ws-price-label { font-size:12px; font-weight:700; color:#4e5948; text-transform:uppercase; letter-spacing:.5px; margin:0 0 6px; }
+.ws-card .ws-price { font-size:clamp(25px,2.4vw,32px); line-height:1.2; color:#31342f; margin:0 0 7px; font-weight:800; }.ws-price > span { font-size:14px; font-weight:400; }
+.ws-card .ws-tax { font-size:12px; color:#596151; line-height:1.6; margin:0; }
+.ws-care { margin-top:22px; padding:18px 14px; border:1px solid #dfe4da; border-radius:9px; background:#f3f5f0; min-height:205px; }
+.ws-care strong { display:block; font-size:21px; line-height:1.4; color:#31342f; }.ws-care strong span { font-size:13px; font-weight:400; }
+.ws-card .ws-care > p:not(.ws-price-label):not(.ws-tax) { margin-top:10px; font-size:13px; line-height:1.65; color:#4e5748; }
+.ws-card .offer-summary { min-height:100px; }.ws-card > ul { flex:1; }.ws-card > .button { margin-top:18px; }
+.ws-note { margin:25px 0 0; font-size:14px; line-height:1.8; color:#51594d; }
+@media (max-width:760px) { .ws-care,.ws-card .offer-summary { min-height:0; }.ws-card .ws-price { font-size:30px; } }

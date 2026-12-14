@@ -2,13 +2,64 @@
   'use strict';
   const requestKey = 'solutions-group-requests';
   const offers = {
-    'event-team': { area: 'Eventmanagement', name: 'Team-Moment' },
-    'event-business': { area: 'Eventmanagement', name: 'Business-Event' },
-    'event-complete': { area: 'Eventmanagement', name: 'Event-Komplett' },
-    'shop-start': { area: 'Webshop', name: 'Shop-Start' },
-    'shop-business': { area: 'Webshop', name: 'Shop-Business' },
-    'shop-plus': { area: 'Webshop', name: 'Shop-Plus' },
-  };
+  "event-team": {
+    "area": "Eventmanagement",
+    "name": "Team-Moment"
+  },
+  "event-business": {
+    "area": "Eventmanagement",
+    "name": "Business-Event"
+  },
+  "event-complete": {
+    "area": "Eventmanagement",
+    "name": "Event-Komplett"
+  },
+  "shop-start": {
+    "area": "Webshop",
+    "name": "Shop-Start",
+    "note": "Bisherige Paketauswahl. Bitte mit den aktuellen Webservice-Boxen abgleichen."
+  },
+  "shop-business": {
+    "area": "Webshop",
+    "name": "Shop-Business",
+    "note": "Bisherige Paketauswahl. Bitte mit den aktuellen Webservice-Boxen abgleichen."
+  },
+  "shop-plus": {
+    "area": "Webshop",
+    "name": "Shop-Plus",
+    "note": "Bisherige Paketauswahl. Bitte mit den aktuellen Webservice-Boxen abgleichen."
+  },
+  "webshop-starter": {
+    "area": "Webshop",
+    "name": "Starter",
+    "price": "Erstellung ab 3.451,00 € einmalig; keine laufende Betreuung enthalten (inkl. 19 % MwSt.)."
+  },
+  "webshop-longlive": {
+    "area": "Webshop",
+    "name": "Longlive",
+    "price": "Erstellung ab 3.451,00 € einmalig · Betreuung 117,81 €/Monat (inkl. 19 % MwSt.)"
+  },
+  "webshop-premium": {
+    "area": "Webshop",
+    "name": "Premium",
+    "price": "Erstellung ab 3.451,00 € einmalig · Betreuung auf Anfrage (inkl. 19 % MwSt.)"
+  },
+  "website-starter": {
+    "area": "Website",
+    "name": "Starter",
+    "price": "Erstellung ab 3.570,00 € einmalig; keine laufende Betreuung enthalten (inkl. 19 % MwSt.)."
+  },
+  "website-longlive": {
+    "area": "Website",
+    "name": "Longlive",
+    "price": "Erstellung ab 3.570,00 € einmalig · Betreuung 76,16 €/Monat (inkl. 19 % MwSt.)"
+  },
+  "website-premium": {
+    "area": "Website",
+    "name": "Premium",
+    "price": "Erstellung ab 3.570,00 € einmalig · Betreuung auf Anfrage (inkl. 19 % MwSt.)"
+  }
+};
   const cartDialog = document.querySelector('#sharedCartDialog');
   const requestDialog = document.querySelector('#requestDialog');
   const content = document.querySelector('[data-shared-cart-content]');
@@ -65,7 +116,7 @@
     closeCart();
     requestForm.reset();
     document.querySelector('#requestStatus').textContent = '';
-    document.querySelector('#requestSelection').value = ids.map(id => `${offers[id].area}: ${offers[id].name}`).join('\n');
+    document.querySelector('#requestSelection').value = ids.map(id => `${offers[id].area}: ${offers[id].name}${offers[id].price ? " – " + offers[id].price : ""}${offers[id].note ? " – " + offers[id].note : ""}`).join('\n');
     requestDialog.showModal();
   }
   function addTotal(parent, label, value, attribute) {
@@ -93,9 +144,9 @@
     content.replaceChildren();
     if (!count) {
       const empty = element('div', undefined, 'sg-cart-empty');
-      empty.append(element('h3', 'Dein Warenkorb wartet auf gute Ideen'), element('p', 'Entdecke Büroeinrichtung und merke dir passende Pakete für Events und Webshops vor.'));
+      empty.append(element('h3', 'Dein Warenkorb wartet auf gute Ideen'), element('p', 'Entdecke Büroeinrichtung und merke dir passende Pakete für Events und Webauftritte vor.'));
       const shop = element('a', 'Produkte entdecken', 'button');
-      shop.href = 'produkte.html?v=social-alle-bereiche-20261204';
+      shop.href = 'produkte.html?v=webservice-boxen-20261214';
       shop.addEventListener('click', closeCart);
       shop.setAttribute('data-cart-shop', '');
       empty.append(shop);
@@ -168,6 +219,8 @@
       requests.forEach(id => {
         const row = element('article', undefined, 'sg-request-row'); row.setAttribute('data-cart-request-row', '');
         const copy = element('div'); copy.append(element('h4', offers[id].name), element('p', offers[id].area));
+        if (offers[id].price) copy.append(element('p', offers[id].price, 'sg-cart-note'));
+        if (offers[id].note) copy.append(element('p', offers[id].note, 'sg-cart-note'));
         const remove = button('Entfernen', `${offers[id].name} aus den Anfragen entfernen`, () => saveRequests(readRequests().filter(item => item !== id)));
         remove.setAttribute('data-cart-remove-request', ''); remove.dataset.cartControl = `request:${id}`;
         row.append(copy, remove); section.append(row);
