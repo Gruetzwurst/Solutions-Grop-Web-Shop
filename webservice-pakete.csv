@@ -1,7 +1,7 @@
-﻿Bereich;Paket;Erstellung netto ab EUR;Erstellung brutto ab EUR;Betreuung netto pro Monat EUR;Betreuung brutto pro Monat EUR;Leistungen
-Webshop;Starter;2900;3451.0;nicht enthalten;nicht enthalten;"Technische Erstellung und Bereitstellung; Technische Fehlerbehebung im vereinbarten Umfang"
-Webshop;Longlive;2900;3451.0;99;117.81;"Technische Erstellung und Bereitstellung; Regelmäßige Plugin- und Systemupdates; Datensicherung; Technische Fehlerbehebung im vereinbarten Umfang"
-Webshop;Premium;2900;3451.0;auf Anfrage;auf Anfrage;"Technische Erstellung und Bereitstellung; Regelmäßige Plugin- und Systemupdates; Datensicherung; Ladezeit-Optimierung; Technische Fehlerbehebung im vereinbarten Umfang"
-Website;Starter;3000;3570.0;nicht enthalten;nicht enthalten;"Technische Erstellung und Bereitstellung; Technische Fehlerbehebung im vereinbarten Umfang"
-Website;Longlive;3000;3570.0;64;76.16;"Technische Erstellung und Bereitstellung; Regelmäßige Plugin- und Systemupdates; Datensicherung; Technische Fehlerbehebung im vereinbarten Umfang"
-Website;Premium;3000;3570.0;auf Anfrage;auf Anfrage;"Technische Erstellung und Bereitstellung; Regelmäßige Plugin- und Systemupdates; Datensicherung; Ladezeit-Optimierung; Technische Fehlerbehebung im vereinbarten Umfang"
+﻿Bereich;Paket;Gesamtpreis netto EUR;Gesamtpreis brutto EUR;Abrechnung;Betreuungszeitraum;Leistungen
+Website;Starter;2900;3451.0;einmalig;keine laufende Betreuung;Erstellung und vereinbarte Fehlerbehebung
+Website;Longlive;3900;4641.0;einmalig;12 Monate ab Bereitstellung, keine automatische Verlaengerung;"Erstellung und vereinbarte Fehlerbehebung; Updates und Datensicherung"
+Website;Premium;4900;5831.0;einmalig;12 Monate ab Bereitstellung, keine automatische Verlaengerung;"Erstellung und vereinbarte Fehlerbehebung; Updates und Datensicherung; Ladezeit-Optimierung"
+Webshop;Starter;3500;4165.0;einmalig;keine laufende Betreuung;Erstellung und vereinbarte Fehlerbehebung
+Webshop;Longlive;4900;5831.0;einmalig;12 Monate ab Bereitstellung, keine automatische Verlaengerung;"Erstellung und vereinbarte Fehlerbehebung; Updates und Datensicherung"
+Webshop;Premium;6500;7735.0;einmalig;12 Monate ab Bereitstellung, keine automatische Verlaengerung;"Erstellung und vereinbarte Fehlerbehebung; Updates und Datensicherung; Ladezeit-Optimierung"

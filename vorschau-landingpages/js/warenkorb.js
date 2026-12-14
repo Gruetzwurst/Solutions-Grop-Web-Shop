@@ -32,32 +32,32 @@
   "webshop-starter": {
     "area": "Webshop",
     "name": "Starter",
-    "price": "Erstellung ab 3.451,00 € einmalig; keine laufende Betreuung enthalten (inkl. 19 % MwSt.)."
+    "price": "Gesamtpaket 4.165,00 € einmalig (inkl. 19 % MwSt.; 3.500,00 € netto). Erstellung ohne laufende Betreuung."
   },
   "webshop-longlive": {
     "area": "Webshop",
     "name": "Longlive",
-    "price": "Erstellung ab 3.451,00 € einmalig · Betreuung 117,81 €/Monat (inkl. 19 % MwSt.)"
+    "price": "Gesamtpaket 5.831,00 € einmalig (inkl. 19 % MwSt.; 4.900,00 € netto). 12 Monate Betreuung inklusive, keine zusätzliche monatliche Paketgebühr und keine automatische Verlängerung."
   },
   "webshop-premium": {
     "area": "Webshop",
     "name": "Premium",
-    "price": "Erstellung ab 3.451,00 € einmalig · Betreuung auf Anfrage (inkl. 19 % MwSt.)"
+    "price": "Gesamtpaket 7.735,00 € einmalig (inkl. 19 % MwSt.; 6.500,00 € netto). 12 Monate Betreuung inklusive, keine zusätzliche monatliche Paketgebühr und keine automatische Verlängerung."
   },
   "website-starter": {
     "area": "Website",
     "name": "Starter",
-    "price": "Erstellung ab 3.570,00 € einmalig; keine laufende Betreuung enthalten (inkl. 19 % MwSt.)."
+    "price": "Gesamtpaket 3.451,00 € einmalig (inkl. 19 % MwSt.; 2.900,00 € netto). Erstellung ohne laufende Betreuung."
   },
   "website-longlive": {
     "area": "Website",
     "name": "Longlive",
-    "price": "Erstellung ab 3.570,00 € einmalig · Betreuung 76,16 €/Monat (inkl. 19 % MwSt.)"
+    "price": "Gesamtpaket 4.641,00 € einmalig (inkl. 19 % MwSt.; 3.900,00 € netto). 12 Monate Betreuung inklusive, keine zusätzliche monatliche Paketgebühr und keine automatische Verlängerung."
   },
   "website-premium": {
     "area": "Website",
     "name": "Premium",
-    "price": "Erstellung ab 3.570,00 € einmalig · Betreuung auf Anfrage (inkl. 19 % MwSt.)"
+    "price": "Gesamtpaket 5.831,00 € einmalig (inkl. 19 % MwSt.; 4.900,00 € netto). 12 Monate Betreuung inklusive, keine zusätzliche monatliche Paketgebühr und keine automatische Verlängerung."
   }
 };
   const cartDialog = document.querySelector('#sharedCartDialog');
@@ -146,7 +146,7 @@
       const empty = element('div', undefined, 'sg-cart-empty');
       empty.append(element('h3', 'Dein Warenkorb wartet auf gute Ideen'), element('p', 'Entdecke Büroeinrichtung und merke dir passende Pakete für Events und Webauftritte vor.'));
       const shop = element('a', 'Produkte entdecken', 'button');
-      shop.href = 'produkte.html?v=webservice-boxen-20261214';
+      shop.href = 'produkte.html?v=paketpreise-20261214';
       shop.addEventListener('click', closeCart);
       shop.setAttribute('data-cart-shop', '');
       empty.append(shop);
